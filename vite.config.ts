@@ -9,11 +9,6 @@ const root = dirname(fileURLToPath(import.meta.url))
 const base = '/portfolio/'
 const archiveRoot = resolve(root, 'Archived')
 const distRoot = resolve(root, 'dist')
-const fontDir = process.env.DIE_GROTESK_DIR ?? '/Users/khang/Documents/DieGrotesk'
-const fontFiles = {
-  roman: resolve(fontDir, 'die-grotesk-vf-roman.ttf'),
-  italic: resolve(fontDir, 'die-grotesk-vf-italic.ttf'),
-}
 
 interface DraftMeta {
   id: string
@@ -196,49 +191,11 @@ function archivePlugin(): Plugin {
   }
 }
 
-function localDieGroteskPlugin(): Plugin {
-  const prefix = `${base}__local-fonts/`
-  const routes: Record<string, string> = {
-    'die-grotesk-roman.ttf': fontFiles.roman,
-    'die-grotesk-italic.ttf': fontFiles.italic,
-  }
-
-  return {
-    name: 'main-local-die-grotesk',
-    apply: 'serve',
-    configureServer(server) {
-      server.middlewares.use((req, res, next) => {
-        const requestPath = (req.url ?? '').split('?')[0]
-        if (!requestPath.startsWith(prefix)) return next()
-        const file = routes[requestPath.slice(prefix.length)]
-        if (!file || !existsSync(file)) return next()
-        res.setHeader('Content-Type', 'font/ttf')
-        res.setHeader('Cache-Control', 'no-store')
-        createReadStream(file).pipe(res)
-      })
-    },
-    transformIndexHtml() {
-      if (!existsSync(fontFiles.roman) || !existsSync(fontFiles.italic)) return []
-      return [
-        {
-          tag: 'style',
-          attrs: { 'data-local-font': 'die-grotesk' },
-          children: `
-@font-face{font-family:"Die Grotesk Dev";src:url("${prefix}die-grotesk-roman.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Die Grotesk Dev";src:url("${prefix}die-grotesk-italic.ttf") format("truetype");font-weight:100 900;font-style:italic;font-display:swap}
-          `.trim(),
-          injectTo: 'head-prepend',
-        },
-      ]
-    },
-  }
-}
-
 export default defineConfig({
   base,
   appType: 'mpa',
   publicDir: resolve(root, 'shared/public'),
-  plugins: [draftsPlugin(drafts), navPagePlugin(), react(), archivePlugin(), localDieGroteskPlugin()],
+  plugins: [draftsPlugin(drafts), navPagePlugin(), react(), archivePlugin()],
   build: {
     outDir: 'dist',
     emptyOutDir: true,

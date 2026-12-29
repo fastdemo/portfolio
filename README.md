@@ -9,7 +9,7 @@ Portfolio hub and its React drafts, deployed to `https://fastdemo.github.io/port
 | `nav-page/` | React hub entry, app, and styles — served at `/portfolio/` |
 | `ledger/` | Draft 01 — all files for the editorial index (ready), served at `/portfolio/ledger/` |
 | `board/`, `lens/`, `dial/`, `folio/` | Queued draft folders, one per future agent/run |
-| `shared/` | Typed content, data hooks, theme, icons, global styles, draft metadata, and `public/` assets |
+| `shared/` | Typed content, data hooks, theme, icons, global styles, Die Grotesk WOFF2 files, draft metadata, and `public/` assets |
 | `scripts/` | Build-time data scripts |
 | `Archived/` | `cool`, `minimal`, and `motion`, moved here untouched and not linked from the hub |
 | `plan.md` | Full brief for the five drafts and parallel agents |
@@ -61,11 +61,11 @@ All remote images and embeds are displayed in grayscale so the monochrome palett
 
 ## Fonts and licence
 
-Die Grotesk is a commercial typeface from Klim Type Foundry. Its binaries are **not** committed or deployed here.
+Die Grotesk is a commercial typeface from Klim Type Foundry. The owner's licence covers web text use.
 
-- Local development: a dev-only Vite middleware serves the purchased desktop variable files from `DIE_GROTESK_DIR` (default `/Users/khang/Documents/DieGrotesk`). Nothing from that folder is copied into `shared/public/` or `dist/`.
-- Visitors: `shared/styles/fonts.css` uses `local()` for an already-installed Die Grotesk face and falls back to Helvetica Neue / Helvetica / Arial. This keeps the public site free of downloadable font software while the local preview renders in Die Grotesk.
-- If you later get a web licence, add a protected, licensed web-font source in that same CSS file. Never put TTF/OTF/WOFF2 files in `shared/public/` or commit them to this public repository.
+- The two official variable WOFF2 files supplied with the licence live in `shared/fonts/`: `die-grotesk-vf-roman.woff2` and `die-grotesk-vf-italic.woff2` (weights 100–900, optical sizes 6–42).
+- `shared/styles/fonts.css` declares both `@font-face` rules as **Die Grotesk**; `shared/styles/global.css` applies that family to the hub and every draft, with Helvetica Neue / Helvetica / Arial as fallback. Vite bundles and fingerprints the fonts in `dist/assets/`.
+- Only the official WOFF2 files belong here. Do not convert or add the desktop TTF/OTF files to the repo or `shared/public/`.
 
 ## Adding a draft
 

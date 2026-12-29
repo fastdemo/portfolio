@@ -35,7 +35,7 @@ The hub at `/portfolio/` reads `shared/drafts.json` + the filesystem. It lists a
    - No accent hue anywhere, including charts, icons, statuses, focus rings, illustrations, images, covers, artwork, and embeds. Apply `filter: grayscale(1)` to remote/local images and iframes.
    - Default to system theme, persist manual toggles with the shared `ThemeToggle` (key `main-theme`), and avoid a flash on load with the inline theme script.
 8. **Die Grotesk, with correct hierarchy.**
-   - Use the shared global font stack (`.ttf` files are **never** put in the repo or `dist/`; see §4).
+   - Use the shared global font stack (Die Grotesk is self-hosted from the official WOFF2 files in `shared/fonts/`; see §4).
    - Display: weight ~500, large optical size, tight leading, **normal letter spacing**.
    - Section headings: weight ~500, optical size smaller than hero.
    - Body: weight 400, comfortable measure (55–70ch) and line-height (1.45–1.6).
@@ -110,7 +110,8 @@ Do not add network requests in sample mode.
 │  ├─ content/portfolio.json  single content source (sample data)
 │  ├─ content.ts, data.ts, theme.ts, ThemeToggle.tsx, icons.tsx
 │  ├─ hooks/                  useWeather, useLocalTime, useGitHubActivity, useMalFavorites
-│  ├─ styles/                 global.css, fonts.css (Die Grotesk stack)
+│  ├─ fonts/                  official Die Grotesk VF WOFF2 files (Roman + Italic)
+│  ├─ styles/                 global.css, fonts.css (Die Grotesk @font-face + stack)
 │  ├─ drafts.json             five draft metadata entries (read by Vite; no edits needed)
 │  ├─ env.d.ts                virtual:main-drafts type
 │  └─ public/                 copied to the web root
@@ -177,14 +178,12 @@ Other shared files:
 
 If something truly blocks you in shared code, write it in your final report instead of racing other agents on shared files. Do not edit `shared/`, `nav-page/`, `shared/content/`, `shared/drafts.json`, `vite.config.ts`, `package.json`, or `ledger/`.
 
-### Fonts — licence workaround (important)
+### Fonts (important)
 
-Die Grotesk is a commercial Klim Type Foundry face and the owner's licence does **not** permit publicly downloadable font files.
+Die Grotesk is a commercial Klim Type Foundry face. The owner's licence covers web text use.
 
-- No Die Grotesk binary is in this repository or in `dist/`.
-- During `npm run dev`, a dev-only Vite plugin serves the locally purchased variable fonts from `DIE_GROTESK_DIR` (default `/Users/khang/Documents/DieGrotesk`) under a dev-only family. Do not copy those files anywhere.
-- In production/preview, `fonts.css` uses `local()` to pick up an installed Die Grotesk, falling back to Helvetica Neue / Helvetica / Arial. The fallback is intentionally close and must still look polished.
-- Never add `.ttf`, `.otf`, or `.woff2` font files to `shared/public/`, a draft folder, or CSS. Use the global body font stack.
+- The official variable WOFF2 files (Roman + Italic) live in `shared/fonts/`; `shared/styles/fonts.css` declares them as `Die Grotesk`, and `shared/styles/global.css` applies the family to every page. Vite bundles and fingerprints them.
+- Use the shared global body font stack unchanged; never add `.ttf`, `.otf`, or extra `.woff2` files to a draft folder. Only the official Klim WOFF2 files belong in `shared/fonts/`.
 
 ---
 
@@ -291,15 +290,15 @@ Use it to understand the shared hooks, contact sheet, sample badge, and finish l
 6. **Run and QA:**
    ```bash
    npm run dev -- --host 127.0.0.1 --port 4321
-   # open http://127.0.0.1:4321/portfolio/<id>/  (dev serves local Die Grotesk)
+   # open http://127.0.0.1:4321/portfolio/<id>/  (same bundled Die Grotesk webfont as production)
    npm run typecheck
    npm run build
    npm run preview -- --host 127.0.0.1 --port 4322
-   # open http://127.0.0.1:4322/portfolio/<id>/  (production/fallback font + built assets)
+   # open http://127.0.0.1:4322/portfolio/<id>/  (production build + assets)
    ```
    - If another agent is editing another draft at the same time and `tsc`/build reports errors outside your folder, verify your folder has none and report the conflict; avoid changing their files. Work in a separate worktree only if your setup allows and the owner asks for it.
    - Check the hub: your draft now shows `Open`, link works, old archives are not listed.
-   - Verify `/portfolio/Archived/...` was not modified; verify no Die Grotesk `.ttf/.woff2` files exist outside `Archived/`.
+   - Verify `/portfolio/Archived/...` was not modified; only the official Die Grotesk WOFF2 files exist in `shared/fonts/`, with no TTF/OTF copies.
 7. **Manual QA checklist:**
    - [ ] Light and dark themes both look finished; toggle persists across reload/navigation.
    - [ ] 390px, 768px, 1440px: no overflow, no clipped headings, no unreadable text.
