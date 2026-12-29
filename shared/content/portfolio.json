@@ -1,0 +1,150 @@
+{
+  "sample": true,
+  "identity": {
+    "name": "Your Name",
+    "avatarUrl": "sample/avatar.svg",
+    "github": {
+      "username": "your-handle"
+    }
+  },
+  "about": [
+    "This is placeholder text for a short introduction. Replace it with two or three sentences about what you do, what you care about, and what you are building now."
+  ],
+  "stack": [
+    {
+      "id": "languages",
+      "label": "Languages",
+      "items": ["TypeScript", "Python"]
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "items": ["Figma", "After Effects"]
+    },
+    {
+      "id": "game-development",
+      "label": "Game development",
+      "items": ["Godot", "Blender"]
+    },
+    {
+      "id": "tools",
+      "label": "Tools",
+      "items": ["Git", "Neovim"]
+    }
+  ],
+  "work": [
+    {
+      "id": "example-app",
+      "title": "Example App",
+      "kind": "App",
+      "summary": "Placeholder description for an app. Replace it with what the project does, the problem it solves, and your role.",
+      "year": "2026",
+      "tags": ["Desktop", "Local-first"],
+      "cover": "sample/work-01.svg",
+      "links": [
+        { "label": "Live demo", "url": "https://example.com" },
+        { "label": "Source", "url": "https://example.com" }
+      ]
+    },
+    {
+      "id": "example-extension",
+      "title": "Example Extension",
+      "kind": "Extension",
+      "summary": "Placeholder description for a browser extension. Swap in a concise note about its purpose and main feature.",
+      "year": "2026",
+      "tags": ["Browser", "Productivity"],
+      "cover": "sample/work-02.svg",
+      "links": [
+        { "label": "Install", "url": "https://example.com" },
+        { "label": "Source", "url": "https://example.com" }
+      ]
+    },
+    {
+      "id": "example-website",
+      "title": "Example Website",
+      "kind": "Website",
+      "summary": "Placeholder description for a website. Describe the brief, the design direction, and what you shipped.",
+      "year": "2025",
+      "tags": ["Editorial", "Responsive"],
+      "cover": "sample/work-03.svg",
+      "links": [
+        { "label": "Visit", "url": "https://example.com" },
+        { "label": "Source", "url": "https://example.com" }
+      ]
+    },
+    {
+      "id": "example-game",
+      "title": "Example Game",
+      "kind": "Game",
+      "summary": "Placeholder description for a game. Use this space for the premise, your role, and a detail worth remembering.",
+      "year": "2025",
+      "tags": ["Godot", "Pixel art"],
+      "cover": "sample/work-04.svg",
+      "links": [
+        { "label": "Play", "url": "https://example.com" },
+        { "label": "Source", "url": "https://example.com" }
+      ]
+    }
+  ],
+  "socials": [
+    {
+      "platform": "x",
+      "label": "X",
+      "handle": "yourhandle",
+      "url": "https://x.com/"
+    },
+    {
+      "platform": "discord",
+      "label": "Discord",
+      "handle": "yourhandle",
+      "url": ""
+    },
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "handle": "your-handle",
+      "url": "https://github.com/"
+    }
+  ],
+  "contact": {
+    "email": "hello@example.com"
+  },
+  "location": {
+    "city": "Sample City",
+    "country": "Exampleland",
+    "timezone": "Asia/Tokyo",
+    "latitude": 35.6762,
+    "longitude": 139.6503
+  },
+  "favorites": {
+    "song": {
+      "title": "Example Track",
+      "artist": "Sample Artist",
+      "artwork": "sample/song-cover.svg",
+      "spotifyUrl": "https://open.spotify.com/"
+    },
+    "reads": [
+      {
+        "title": "Example Book Title",
+        "author": "Author Name",
+        "kind": "Book",
+        "url": "https://example.com"
+      },
+      {
+        "title": "Example Long-form Article",
+        "author": "Writer Name",
+        "kind": "Article",
+        "url": "https://example.com"
+      },
+      {
+        "title": "Example Biography",
+        "author": "Biographer Name",
+        "kind": "Biography",
+        "url": "https://example.com"
+      }
+    ],
+    "mal": {
+      "username": "your-mal"
+    }
+  }
+}

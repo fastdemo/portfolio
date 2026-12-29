@@ -1,0 +1,27 @@
+/*
+ * Die Grotesk is a commercial typeface (Klim Type Foundry).
+ * No font binaries live in this repository or its public build.
+ *
+ * - Local development: a dev-only Vite middleware serves the purchased desktop
+ *   variable files from the machine at DIE_GROTESK_DIR. They never enter dist/.
+ * - Visitors: use an already-installed Die Grotesk face (local()), otherwise
+ *   the Helvetica-based fallback stack below carries the hierarchy.
+ *
+ * A licensed, protected web-font source can be added here later without
+ * touching component styles. Do not place unlicensed WOFF2/TTF files in public/.
+ */
+@font-face {
+  font-family: "Die Grotesk Local";
+  src: local("Die Grotesk VF"), local("DieGroteskVF-Roman"), local("Die Grotesk");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Die Grotesk Local";
+  src: local("Die Grotesk VF Italic"), local("DieGroteskVF-Italic"), local("Die Grotesk Italic");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,78 @@
+{
+  "anime": [
+    {
+      "key": "anime-sample-01",
+      "title": "Paper Sky",
+      "image": "sample/anime-01.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "anime-sample-02",
+      "title": "Night Bus",
+      "image": "sample/anime-02.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "anime-sample-03",
+      "title": "The Quiet Machine",
+      "image": "sample/anime-03.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "anime-sample-04",
+      "title": "Glass Harbor",
+      "image": "sample/anime-04.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "anime-sample-05",
+      "title": "Signal Drift",
+      "image": "sample/anime-05.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "anime-sample-06",
+      "title": "Small Hours",
+      "image": "sample/anime-06.svg",
+      "url": "https://myanimelist.net/"
+    }
+  ],
+  "manga": [
+    {
+      "key": "manga-sample-01",
+      "title": "Blank Panels",
+      "image": "sample/manga-01.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "manga-sample-02",
+      "title": "Rain Ledger",
+      "image": "sample/manga-02.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "manga-sample-03",
+      "title": "Orbit Club",
+      "image": "sample/manga-03.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "manga-sample-04",
+      "title": "Paper Lantern",
+      "image": "sample/manga-04.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "manga-sample-05",
+      "title": "Static Garden",
+      "image": "sample/manga-05.svg",
+      "url": "https://myanimelist.net/"
+    },
+    {
+      "key": "manga-sample-06",
+      "title": "Last Train",
+      "image": "sample/manga-06.svg",
+      "url": "https://myanimelist.net/"
+    }
+  ]
+}

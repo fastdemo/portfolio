@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ledger",
+    "number": "01",
+    "name": "Ledger",
+    "form": "Editorial index",
+    "summary": "Numbered chapters beside a fixed identity spine."
+  },
+  {
+    "id": "board",
+    "number": "02",
+    "name": "Board",
+    "form": "Bento board",
+    "summary": "Content types arranged as asymmetric tiles."
+  },
+  {
+    "id": "lens",
+    "number": "03",
+    "name": "Lens",
+    "form": "Morphing glass",
+    "summary": "Frosted planes over a monochrome light field."
+  },
+  {
+    "id": "dial",
+    "number": "04",
+    "name": "Dial",
+    "form": "Radial instrument",
+    "summary": "A rotating chapter dial with one reading pane."
+  },
+  {
+    "id": "folio",
+    "number": "05",
+    "name": "Folio",
+    "form": "Print spreads",
+    "summary": "Full-viewport typographic chapters in ink and paper."
+  }
+]

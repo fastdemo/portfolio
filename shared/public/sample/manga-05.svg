@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" role="img">
+<rect width="480" height="640" fill="#d4d4d4"/>
+<g fill="#0a0a0a" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">
+  <text x="28" y="44">SAMPLE</text>
+  <text x="452" y="44" text-anchor="end">MANGA / 05</text>
+</g>
+<rect x="28" y="62" width="424" height="1" fill="#0a0a0a" fill-opacity=".45"/>
+<rect x="28" y="594" width="424" height="1" fill="#0a0a0a" fill-opacity=".45"/>
+<text x="28" y="622" fill="#0a0a0a" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2.4" opacity=".72">PLACEHOLDER COVER / MANGA / 05</text>
+
+<path d="M70 538 216 178l86 150 54-96 60 306Z" fill="#0a0a0a"/>
+<path d="M70 538 216 178l86 150" fill="none" stroke="#f2f2f2" stroke-width="7"/>
+<path d="M262 538 378 334" stroke="#f2f2f2" stroke-width="7"/>
+<circle cx="114" cy="156" r="26" fill="#0a0a0a"/>
+<rect x="356" y="140" width="58" height="110" fill="none" stroke="#0a0a0a" stroke-width="5"/>
+
+</svg>
