@@ -33,5 +33,12 @@
     "name": "Folio",
     "form": "Print spreads",
     "summary": "Full-viewport typographic chapters in ink and paper."
+  },
+  {
+    "id": "mosaic",
+    "number": "06",
+    "name": "Mosaic",
+    "form": "Glass bento",
+    "summary": "Modular glass panels in one composed view."
   }
 ]

@@ -18,5 +18,5 @@
     "skipLibCheck": true,
     "types": ["vite/client", "node"]
   },
-  "include": ["shared", "nav-page", "ledger", "board", "lens", "dial", "folio", "vite.config.ts"]
+  "include": ["shared", "nav-page", "ledger", "board", "lens", "dial", "folio", "mosaic", "vite.config.ts"]
 }

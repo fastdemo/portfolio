@@ -7,12 +7,13 @@ Portfolio hub and its React drafts, deployed to `https://fastdemo.github.io/port
 | path | what |
 | --- | --- |
 | `nav-page/` | React hub entry, app, and styles — served at `/portfolio/` |
-| `ledger/` | Draft 01 — all files for the editorial index (ready), served at `/portfolio/ledger/` |
-| `board/`, `lens/`, `dial/`, `folio/` | Queued draft folders, one per future agent/run |
+| `ledger/` | Draft 01 — editorial index, served at `/portfolio/ledger/` |
+| `board/`, `lens/`, `dial/`, `folio/` | Drafts 02–05 — bento board, morphing glass, radial instrument, print spreads |
+| `mosaic/` | Draft 06 — Glass bento, one-screen monochrome glass tiles, served at `/portfolio/mosaic/` |
 | `shared/` | Typed content, data hooks, theme, icons, global styles, Die Grotesk WOFF2 files, draft metadata, and `public/` assets |
 | `scripts/` | Build-time data scripts |
 | `Archived/` | `cool`, `minimal`, and `motion`, moved here untouched and not linked from the hub |
-| `plan.md` | Full brief for the five drafts and parallel agents |
+| `plan.md` | Shared brief for the drafts and agent rules |
 
 Generated or local-only folders (`node_modules/`, `dist/`, `OpenCode/`, `.playwright-mcp/`) are gitignored.
 
@@ -69,10 +70,10 @@ Die Grotesk is a commercial typeface from Klim Type Foundry. The owner's licence
 
 ## Adding a draft
 
-Each draft is self-contained in its own top-level folder (`ledger/` is the reference; queued drafts are `board/`, `lens/`, `dial/`, and `folio/`).
+Each draft is self-contained in its own top-level folder (`ledger/` through `mosaic/`).
 
 1. Create `<id>/index.html` and put every file for the draft inside `<id>/` (entry, components, CSS, local helpers).
-2. That is all: Vite automatically adds `<id>/index.html` as a build entry when it exists, and the hub's `virtual:main-drafts` module marks it ready and links it. `shared/drafts.json` only holds the five titles/descriptions; it does not need editing.
+2. That is all: Vite automatically adds `<id>/index.html` as a build entry when it exists, and the hub's `virtual:main-drafts` module marks it ready and links it. `shared/drafts.json` holds the six titles/descriptions and needs an entry for each draft.
 3. Reuse `shared/` for content types, data hooks, theme handling, and small utilities; keep layout, styling, and interactions inside the draft folder.
 4. Read `plan.md` for the full brief, per-draft directions, shared API, and parallel-agent rules.
 
